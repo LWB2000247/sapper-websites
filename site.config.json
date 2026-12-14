@@ -4,9 +4,9 @@
  "legal_name": "Sapper Advanced Technologies LLC",
  "dba_text": "Sapper Websites is a DBA of Sapper Advanced Technologies LLC",
  "parent_site_url": "https://sapperadvanced.com",
- "slogan": "Your business. Your website. No hassle.",
- "page_title": "Websites for Small Businesses | Sapper Websites",
- "description": "We design and build clear, mobile-friendly websites for small businesses, and help with domain, hosting, forms and updates. Send a short form to get started.",
+ "slogan": "No website yet. Site looks old. Get the call.",
+ "page_title": "1-Page Website, $450, Live in 48 Hours | Sapper Websites",
+ "description": "A 1-page website for US small businesses: $450, live in 48 hours. For dentists, roofers, gyms, plumbers, landscapers, and auto shops with no site, or an outdated one.",
  "clarity_id": "z29nk8iu7w",
  "phone_display": "740-259-5954",
  "phone_tel": "+17402595954",
@@ -28,16 +28,13 @@
  "legal_notice_label": "Legal Notice",
  "legal_notice_url": "legal-notice.html",
  "nav_links": [
-  {"label": "About", "href": "#about"},
-  {"label": "Services", "href": "#services"},
   {"label": "Our work", "href": "#work"},
   {"label": "Pricing", "href": "#pricing"},
-  {"label": "The group", "href": "#group"},
   {"label": "FAQ", "href": "#faq"}
  ],
- "nav_cta_label": "Get my website",
+ "nav_cta_label": "Get my $450 website",
  "nav_cta_href": "#start",
  "thanks_heading": "Request received",
- "thanks_text": "Thank you. We read every request. If we can help, we will email you a short proposal with the next steps. Nothing is agreed until you confirm it.",
+ "thanks_text": "Thank you. We read every request. If we can help, we email you to start your 1-page website. Nothing is agreed until you confirm it.",
  "thanks_note": "No call needed. Just reply to our email."
 }
