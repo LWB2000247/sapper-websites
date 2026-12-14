@@ -152,7 +152,7 @@
     }
   }
   function kickRate() {
-    if (rateLoop) return;
+    if (!track || rateLoop) return;
     rateLoop = true;
     window.requestAnimationFrame(easeRate);
   }
