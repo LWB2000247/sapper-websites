@@ -126,6 +126,7 @@ html.is-scrolled .home .site-header{
   line-height:1.5
 }
 .home .section-intro{max-width:38rem;margin:0 auto;text-align:center}
+.home .section-intro+.section-intro{margin-top:.75rem}
 .home .hero-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.75rem 1.25rem;margin-top:clamp(14px,2vh,22px)}
 @media(min-width:56rem){
   .home .hero-sub,.home .hero-offer-note{margin-left:0;margin-right:0}
