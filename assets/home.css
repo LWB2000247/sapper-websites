@@ -289,9 +289,6 @@ html.is-scrolled .home .site-header{
   padding:0;
   list-style:none
 }
-@media(min-width:48rem){
-  .home .work-list{grid-template-columns:1fr 1fr}
-}
 .home .work-card{
   display:flex;
   flex-direction:column;
@@ -299,7 +296,17 @@ html.is-scrolled .home .site-header{
   background:#fff;
   border:1px solid rgba(49,39,38,.12);
   border-radius:22px;
-  overflow:hidden
+  overflow:hidden;
+  box-shadow:none
+}
+@media(min-width:48rem){
+  .home .work-card{
+    display:grid;
+    grid-template-columns:minmax(0,1.45fr) minmax(16rem,.75fr);
+    align-items:center
+  }
+  .home .work-card img{height:100%;min-height:280px}
+  .home .work-card div{padding:1.5rem 1.6rem}
 }
 .home .work-card img{
   display:block;
