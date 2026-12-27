@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sample Roofing Layout</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:#1C1917;font-family:Inter,system-ui,sans-serif;line-height:1.5}
+.banner{margin:0;padding:.7rem 1rem;background:#1C1917;color:#fff;font-size:14px;text-align:center}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;align-items:center;padding:1rem clamp(1rem,4vw,3rem);border-bottom:1px solid #E7E5E4}
+.brand{margin:0;font-weight:700}
+.place{margin:0;color:#57534E;font-size:14px}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid #B45309;border-radius:999px;color:#B45309;text-decoration:none;font-weight:600}
+.hero{background:#FFFBEB;padding:clamp(1.5rem,4vw,3.5rem) clamp(1rem,4vw,3rem)}
+.hero-grid{display:grid;gap:1.5rem;max-width:72rem;margin:0 auto}
+h1{margin:0 0 .75rem;font-size:clamp(2rem,4vw,3.4rem);line-height:1.05;letter-spacing:-.03em}
+.sub{margin:0;max-width:38rem;font-size:1.05rem}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0 0;padding:0;list-style:none}
+.badges li{border:1px solid #B45309;border-radius:999px;padding:.35rem .7rem;font-size:14px;color:#B45309}
+.card{background:#fff;border:1px solid #E7E5E4;border-radius:16px;padding:1rem}
+.card h2{margin:0 0 .75rem;font-size:1.25rem}
+.card label{display:block;margin:.6rem 0 .25rem;font-size:14px;font-weight:600}
+.card input{width:100%;min-height:44px;border:1px solid #D6D3D1;border-radius:10px;padding:0 .75rem;font:inherit}
+.card button{margin-top:.9rem;min-height:44px;width:100%;border:0;border-radius:999px;background:#B45309;color:#fff;font:inherit;font-weight:600}
+.note{margin:.75rem 0 0;font-size:14px;color:#57534E}
+.services{max-width:72rem;margin:0 auto;padding:2rem clamp(1rem,4vw,3rem)}
+.services h2{margin:0 0 1rem;font-size:1.5rem}
+.services ul{display:grid;gap:.75rem;margin:0;padding:0;list-style:none}
+.services li{border-top:1px solid #E7E5E4;padding:.85rem 0}
+.services h2, .services li h2{margin:0;font-size:1.15rem}
+footer{padding:1.25rem clamp(1rem,4vw,3rem) 2rem;border-top:1px solid #E7E5E4;color:#57534E;font-size:14px}
+@media(min-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(16rem,.7fr);align-items:start}
+  .services ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+  .services li{border-top:0;border-left:3px solid #B45309;padding:.2rem 0 .2rem .8rem}
+}
+</style>
+</head>
+<body>
+<p class="banner">SAMPLE DESIGN · CONCEPT DEMO: Layout example by Sapper Websites (not a client business)</p>
+<header>
+  <div>
+    <p class="brand">Sample Roofing Layout</p>
+    <p class="place">Your City & Service Area</p>
+  </div>
+  <a class="pill" href="#lead">Call (000) 000-0000 · Sample</a>
+</header>
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <h1>Leaking roof? Fixed fast, priced upfront.</h1>
+      <p class="sub">Storm repair, full shingle & metal replacements, and free roof inspections for local homeowners.</p>
+      <ul class="badges"><li>Licensed & Insured</li><li>Same-Week Repairs</li><li>Written Upfront Quotes</li><li>Workmanship Warranty</li></ul>
+    </div>
+    <form class="card" id="lead" action="#" method="get">
+      <h2>Get a Free Roof Inspection</h2>
+      <label for="name">Name</label>
+      <input id="name" name="name" autocomplete="name">
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" autocomplete="tel">
+      <button type="button">Send</button>
+      
+    </form>
+  </div>
+</section>
+<section class="services">
+  <h2>Services</h2>
+  <ul><li><h2>Emergency Leak Repair</h2></li><li><h2>Full Roof Replacement</h2></li><li><h2>Storm & Hail Inspections</h2></li></ul>
+</section>
+<footer>Sample design / concept demo by Sapper Websites (sapperwebsites.com). Example layout only, not a client business.</footer>
+</body>
+</html>
