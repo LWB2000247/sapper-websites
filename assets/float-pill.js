@@ -51,6 +51,7 @@
     return document.querySelector('[aria-labelledby="' + id + '"]');
   });
   phoneSections.push(document.getElementById("contact"));
+  phoneSections.push(document.getElementById("schedule-call"));
   phoneSections.push(document.querySelector(".site-footer"));
   phoneSections = phoneSections.filter(Boolean);
 
