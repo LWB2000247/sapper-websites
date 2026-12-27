@@ -599,6 +599,24 @@ html.js-magnet .home .btn,html.js-magnet .home .nav-cta{transition:transform .18
   .home .plan-best{background:#221E1A}
   .home .hero-glow span,.home .glass-blob{background:none}
 }
+.home .sample-links{list-style:none;margin:1.25rem auto 0;padding:0;max-width:980px}
+.home .sample-links li{padding:.7rem 0;border-top:1px solid var(--line)}
+.home .sample-links li:last-child{border-bottom:1px solid var(--line)}
+.home .sample-links span{display:inline-block;margin-right:.55rem;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.home .sample-design{margin:2rem auto 0;max-width:22rem}
+.home .sample-design figcaption{margin:0 0 .65rem;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.home .sample-page{border:1px solid rgba(49,39,38,.16);padding:1.15rem 1rem 1.25rem;background:#FFF8ED;color:#312726}
+.home .sample-page h3{margin:1rem 0 .3rem;font-size:1.2rem}
+.home .sample-page h3:first-child{margin-top:0}
+.home .sample-page p,.home .sample-page li{margin:0;font-size:15px;line-height:1.45}
+.home .sample-page ul{margin:.2rem 0 0;padding:0;list-style:none}
+.home.trade main{padding-top:5.5rem}
+.home h1#trade-h{color:#312726;text-align:center;max-width:16em;margin-inline:auto}
+.home .trade-blocks{max-width:40rem;margin:2rem auto 0}
+.home .trade-blocks h2{font-size:clamp(28px,3vw,40px);text-align:left;margin:1.4rem 0 .4rem}
+.home .trade-blocks p{margin:0}
+.home .trade-copy{max-width:40rem;margin:1.25rem auto 0}
+.home .trade-copy p{margin:0 0 .85rem}
 @media (prefers-reduced-transparency:reduce){
   .home .site-header,html.is-scrolled .home .site-header{background:#FFFCFA;-webkit-backdrop-filter:none;backdrop-filter:none}
   .home .nav-cta,.home .float-cta{background:#141210;color:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
