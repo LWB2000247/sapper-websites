@@ -106,10 +106,11 @@ for fname, title, desc in legal_pages:
                   .replace("{{legal_description}}", html.escape(desc, quote=True))
                   .replace("{{legal_file}}", fname), page_nav(False))
     (root / fname).write_text(page.replace("@@LEGAL_BODY@@", body))
-TIMELINE = "We aim to have your preview page ready to review within 48 hours after you send us your business details. If you don't like it, you pay nothing and walk away. You only pay $450 once you approve it to go live."
-OWNERSHIP = "The preview stays our property until paid, and nothing goes live without your written agreement and payment."
+OFFER = "First 10 clients: $0 build, then $50/month for 6 months ($300 total minimum). We build your preview page first, targeting 48 hours after you send us your business details. If you don't like it, you pay nothing and walk away. Once you approve it to go live, the 6-month plan covers hosting, a standard domain and reasonable text or photo updates, then continues month-to-month at $50/month with 30 days' email notice to cancel. Standard pricing after the first 10 clients: $450 build and $100/month management. Prices in US dollars, plus any sales tax that applies."
+PORTFOLIO = "We are offering this to our first 10 clients to build our client portfolio and show what we can do. If you are happy with the live site, an honest testimonial is appreciated, never required."
+OWNERSHIP = "The preview stays our property until you sign the written agreement and make your first monthly payment, and nothing goes live before then."
 BUILD_LINE = "I build each site with modern tools, including AI, and check and finish every page myself."
-COST = "A 1-page website is $450. We build your preview page first. " + TIMELINE + " " + OWNERSHIP + " After launch, maintenance is $190 a month on the 12-month plan or $220 a month on the 6-month plan, with hosting and your domain included. 2 rounds of revisions included. Full terms, including payment and cancellation, are in the written agreement we send you by email before you commit."
+COST = OFFER + " " + OWNERSHIP + " " + PORTFOLIO + " 2 rounds of revisions included. Full terms, including payment and cancellation, are in the written agreement we send you by email before you commit."
 WRITE = "No. You tell us about your business. " + BUILD_LINE
 trades = [
     {
@@ -118,7 +119,7 @@ trades = [
         "h1": "Websites for plumbers",
         "demo": "/demos/plumbing-hvac.html",
         "lead": "A plumber needs a page that says what work you do and how a customer can call.",
-        "description": "A 1-page website for plumbers, with services, service area, and a phone number or contact form. $450.",
+        "description": "A 1-page website for plumbers, with services, service area, and a phone number or contact form. First 10 clients: $0 build, then $50 a month.",
         "blocks": [
             ("Getting calls", "The page puts your phone number and contact form where a visitor can find them, so a person with a leak can call or write."),
             ("Mobile speed", "The page is one column on a phone, with the services and the contact details near the top."),
@@ -137,7 +138,7 @@ trades = [
         "h1": "Websites for roofers",
         "demo": "/demos/roofing.html",
         "lead": "A roofer needs a page that says what roof work you do and how a customer can ask for an estimate.",
-        "description": "A 1-page website for roofers, with services, service area, and a phone number or contact form. $450.",
+        "description": "A 1-page website for roofers, with services, service area, and a phone number or contact form. First 10 clients: $0 build, then $50 a month.",
         "blocks": [
             ("Getting estimate requests", "The page puts your phone number and contact form where a visitor can find them, so a homeowner can ask for an estimate."),
             ("Mobile speed", "The page is one column on a phone, with the services and the contact details near the top."),
@@ -156,7 +157,7 @@ trades = [
         "h1": "Websites for dentists",
         "demo": "/demos/dental.html",
         "lead": "A dentist needs a page that says what care you offer and how a patient can ask for an appointment.",
-        "description": "A 1-page website for dentists, with services, service area, and a phone number or contact form. $450.",
+        "description": "A 1-page website for dentists, with services, service area, and a phone number or contact form. First 10 clients: $0 build, then $50 a month.",
         "blocks": [
             ("Getting appointment requests", "The page puts your phone number and contact form where a visitor can find them, so a patient can ask for an appointment."),
             ("Mobile speed", "The page is one column on a phone, with the services and the contact details near the top."),
