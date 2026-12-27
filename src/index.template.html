@@ -26,8 +26,8 @@
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Archivo-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=75">
-<link rel="stylesheet" href="assets/home.css?v=82">
+<link rel="stylesheet" href="assets/style.css?v=76">
+<link rel="stylesheet" href="assets/home.css?v=83">
 <script>document.documentElement.classList.add("js");window.__formOpened=Date.now();</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"{{brand_name}}","url":"https://{{domain}}/","description":"{{description}}","parentOrganization":{"@type":"Organization","name":"{{legal_name}}","url":"{{parent_site_url}}"},"address":{"@type":"PostalAddress","streetAddress":"{{address_street}}","addressLocality":"{{address_city}}","addressRegion":"{{address_state}}","postalCode":"{{address_zip}}","addressCountry":"US"},"areaServed":["US","Worldwide"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"First 10 clients: $0 build, then $50/month for 6 months ($300 total minimum). Standard pricing after the first 10 clients: $450 build and $100/month management."}}
@@ -248,11 +248,12 @@
   </section>
 
   <section id="contact" class="contact" aria-labelledby="contact-h">
+    <span id="schedule-call" class="anchor-alias"></span>
     <div class="container">
     <div class="contact-grid">
       <div class="contact-intro">
         <h2 id="contact-h">Start your 1-page website.</h2>
-        <p class="muted">We reply by email. No call needed.</p>
+        <p class="muted">Leave your details and a good time for a quick call. We will go over your business together and build your preview page.</p>
         <p class="hint">Only the starred answers are required.</p>
         <p class="hint">Sapper Websites is a DBA of Sapper Advanced Technologies LLC, based in Piketon, Ohio.</p>
       </div>
@@ -278,9 +279,9 @@
         </div>
         <div class="form-row">
         <div class="field">
-          <label for="f-phone">Phone<span class="opt"> (optional)</span></label>
-          <input id="f-phone" name="Phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" aria-describedby="f-phone-err" data-clarity-mask="True">
-          <p id="f-phone-err" class="field-error"></p>
+          <label for="f-phone">Phone number <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-phone" name="Phone number" type="tel" required aria-required="true" autocomplete="tel" inputmode="tel" maxlength="30" aria-describedby="f-phone-err" data-clarity-mask="True">
+          <p id="f-phone-err" class="field-error">Please enter your phone number.</p>
         </div>
         <div class="field">
           <label for="f-business">Business name <span class="req" aria-hidden="true">*</span></label>
@@ -289,9 +290,9 @@
         </div>
         </div>
         <div class="field">
-          <label for="f-need">What you need <span class="req" aria-hidden="true">*</span></label>
-          <textarea id="f-need" name="What you need" rows="4" required aria-required="true" maxlength="1500" placeholder="What do you need, in a sentence or two?" aria-describedby="f-need-err" data-clarity-mask="True"></textarea>
-          <p id="f-need-err" class="field-error">Please say what you need.</p>
+          <label for="f-call">Best day and time for a quick call <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-call" name="Best day and time for a quick call" type="text" required aria-required="true" maxlength="120" placeholder="Tuesday morning" aria-describedby="f-call-err" data-clarity-mask="True">
+          <p id="f-call-err" class="field-error">Please enter the best day and time for a quick call.</p>
         </div>
         <div class="field">
           <label for="f-site">Current site or domain<span class="opt"> (optional)</span></label>
@@ -305,95 +306,7 @@
         </div>
         <div class="form-submit">
           <button class="btn btn-primary btn-lg" type="submit">{{nav_cta_label}}</button>
-          <p class="form-after">No call needed. We reply by email.</p>
-        </div>
-        <p class="hp" aria-hidden="true">
-          <label>Leave this field empty<input type="text" name="_honey" tabindex="-1" autocomplete="off" data-clarity-mask="True"></label>
-        </p>
-      </form>
-      </div>
-    </div>
-    </div>
-  </section>
-
-  <section id="schedule-call" class="contact" aria-labelledby="schedule-h">
-    <div class="container">
-    <div class="contact-grid">
-      <div class="contact-intro">
-        <h2 id="schedule-h">Schedule a call.</h2>
-        <p class="muted">Tell us when to call. We will call you at your chosen time.</p>
-        <p class="hint">Only the starred answers are required.</p>
-        <p class="hint">By submitting your phone number, you are asking Sapper Websites to call you back at your requested time.</p>
-      </div>
-      <div class="contact-form">
-      <form data-clarity-mask="True" id="schedule-call-form" class="form" action="https://formsubmit.co/e86e443427ce91d35f0997069968e91a" method="POST" accept-charset="UTF-8" aria-labelledby="schedule-h">
-        <input type="hidden" name="_subject" value="Sapper Websites: Schedule a call request" data-clarity-mask="True">
-        <input type="hidden" name="_template" value="table" data-clarity-mask="True">
-        <input type="hidden" name="_captcha" value="false" data-clarity-mask="True">
-        <input type="hidden" name="_next" value="https://{{domain}}/thanks.html" data-clarity-mask="True">
-        <p id="call-guard-msg" class="field-error" role="alert"></p>
-        <p class="sr-only">Required fields are marked with an asterisk.</p>
-        <div class="form-row">
-        <div class="field">
-          <label for="c-name">Name <span class="req" aria-hidden="true">*</span></label>
-          <input id="c-name" name="Name" type="text" required aria-required="true" autocomplete="name" maxlength="80" aria-describedby="c-name-err" data-clarity-mask="True">
-          <p id="c-name-err" class="field-error">Please enter your name.</p>
-        </div>
-        <div class="field">
-          <label for="c-business">Business name <span class="req" aria-hidden="true">*</span></label>
-          <input id="c-business" name="Business name" type="text" required aria-required="true" autocomplete="organization" maxlength="120" aria-describedby="c-business-err" data-clarity-mask="True">
-          <p id="c-business-err" class="field-error">Please enter the business name.</p>
-        </div>
-        </div>
-        <div class="form-row">
-        <div class="field">
-          <label for="c-phone">Phone number <span class="req" aria-hidden="true">*</span></label>
-          <input id="c-phone" name="Phone number" type="tel" required aria-required="true" autocomplete="tel" inputmode="tel" maxlength="30" aria-describedby="c-phone-err" data-clarity-mask="True">
-          <p id="c-phone-err" class="field-error">Please enter your phone number.</p>
-        </div>
-        <div class="field">
-          <label for="c-email">Email <span class="req" aria-hidden="true">*</span></label>
-          <input id="c-email" name="Email" type="email" required aria-required="true" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="120" aria-describedby="c-email-err" data-clarity-mask="True">
-          <p id="c-email-err" class="field-error">Please enter a valid email address.</p>
-        </div>
-        </div>
-        <div class="form-row">
-        <div class="field">
-          <label for="c-day">Preferred day <span class="req" aria-hidden="true">*</span></label>
-          <input id="c-day" name="Preferred day" type="text" required aria-required="true" maxlength="80" placeholder="Tuesday" aria-describedby="c-day-err" data-clarity-mask="True">
-          <p id="c-day-err" class="field-error">Please enter a preferred day.</p>
-        </div>
-        <div class="field">
-          <label for="c-window">Preferred time window <span class="req" aria-hidden="true">*</span></label>
-          <select id="c-window" name="Preferred time window" required aria-required="true" aria-describedby="c-window-err" data-clarity-mask="True">
-            <option value="">Choose a time window</option>
-            <option>Weekday morning</option>
-            <option>Weekday afternoon</option>
-            <option>Early evening</option>
-          </select>
-          <p id="c-window-err" class="field-error">Please choose a time window.</p>
-        </div>
-        </div>
-        <div class="field">
-          <label for="c-zone">Time zone <span class="req" aria-hidden="true">*</span></label>
-          <select id="c-zone" name="Time zone" required aria-required="true" aria-describedby="c-zone-err" data-clarity-mask="True">
-            <option value="">Choose a time zone</option>
-            <option>Eastern</option>
-            <option>Central</option>
-            <option>Mountain</option>
-            <option>Pacific</option>
-            <option>Other</option>
-          </select>
-          <p id="c-zone-err" class="field-error">Please choose a time zone.</p>
-        </div>
-        <div class="consent">
-          <input id="c-consent" name="Agreement" type="checkbox" value="{{consent_label}}" required aria-required="true" aria-describedby="c-consent-err" data-clarity-mask="True">
-          <label for="c-consent">I agree to the <a href="{{terms_url}}">{{terms_label}}</a> and <a href="{{privacy_url}}">{{privacy_label}}</a>.</label>
-          <p id="c-consent-err" class="field-error">Please agree to the Terms of Service and Privacy Policy.</p>
-        </div>
-        <p class="form-after">By submitting your phone number, you are asking Sapper Websites to call you back at your requested time.</p>
-        <div class="form-submit">
-          <button class="btn btn-primary btn-lg" type="submit">Schedule a call</button>
+          <p class="form-after">By submitting your phone number, you are asking Sapper Websites to call you back at your requested time.</p>
         </div>
         <p class="hp" aria-hidden="true">
           <label>Leave this field empty<input type="text" name="_honey" tabindex="-1" autocomplete="off" data-clarity-mask="True"></label>
@@ -429,7 +342,7 @@
   var opened = window.__formOpened || Date.now();
   var ajaxUrl = "https://formsubmit.co/ajax/e86e443427ce91d35f0997069968e91a";
   var sendError = "Sorry, that didn't go through. Please try again in a moment.";
-  var ids = {name:"f-name", email:"f-email", phone:"f-phone", business:"f-business", need:"f-need", site:"f-site", consent:"f-consent"};
+  var ids = {name:"f-name", email:"f-email", phone:"f-phone", business:"f-business", callTime:"f-call", site:"f-site", consent:"f-consent"};
   function read(id) {
     var el = document.getElementById(id);
     return el ? el.value : "";
@@ -467,13 +380,13 @@
         email: read("f-email"),
         phone: read("f-phone"),
         business: read("f-business"),
-        need: read("f-need"),
+        callTime: read("f-call"),
         site: read("f-site"),
         consent: !!(consent && consent.checked),
         honey: honey ? honey.value : ""
       }, { elapsedMs: Date.now() - opened });
       var values = result.values;
-      var map = {name:"f-name", email:"f-email", phone:"f-phone", business:"f-business", need:"f-need", site:"f-site"};
+      var map = {name:"f-name", email:"f-email", phone:"f-phone", business:"f-business", callTime:"f-call", site:"f-site"};
       Object.keys(map).forEach(function (key) {
         var el = document.getElementById(map[key]);
         if (el) el.value = values[key];
@@ -528,99 +441,6 @@
         showSendError(btn);
       });
     } catch (err) {}
-  });
-})();
-</script>
-<script>
-(function () {
-  var f = document.getElementById("schedule-call-form");
-  if (!f) return;
-  var opened = window.__formOpened || Date.now();
-  var ajaxUrl = "https://formsubmit.co/ajax/e86e443427ce91d35f0997069968e91a";
-  var sendError = "Sorry, that didn't go through. Please try again in a moment.";
-  var emailRe = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
-  var phoneRe = /^[0-9+() -]+$/;
-  function val(id) {
-    var el = document.getElementById(id);
-    return el ? String(el.value || "").trim() : "";
-  }
-  function setErr(id, msg) {
-    var el = document.getElementById(id);
-    var err = document.getElementById(id + "-err");
-    if (el) el.setAttribute("aria-invalid", "true");
-    if (err) { err.textContent = msg; err.classList.add("is-on"); }
-  }
-  function clearErrors() {
-    var nodes = f.querySelectorAll(".field-error");
-    for (var i = 0; i < nodes.length; i++) nodes[i].classList.remove("is-on");
-    var bad = f.querySelectorAll("[aria-invalid]");
-    for (var j = 0; j < bad.length; j++) bad[j].removeAttribute("aria-invalid");
-    var box = document.getElementById("call-guard-msg");
-    if (box) box.textContent = "";
-  }
-  f.addEventListener("submit", function (ev) {
-    var honey = f.querySelector('input[name="_honey"]');
-    var consent = document.getElementById("c-consent");
-    var errors = {};
-    if (!val("c-name")) errors["c-name"] = "Please enter your name.";
-    if (!val("c-business")) errors["c-business"] = "Please enter the business name.";
-    if (!val("c-phone")) errors["c-phone"] = "Please enter your phone number.";
-    else if (!phoneRe.test(val("c-phone"))) errors["c-phone"] = "Please enter a valid phone number.";
-    if (!val("c-email")) errors["c-email"] = "Please enter your email address.";
-    else if (!emailRe.test(val("c-email"))) errors["c-email"] = "Please enter a valid email address.";
-    if (!val("c-day")) errors["c-day"] = "Please enter a preferred day.";
-    if (!val("c-window")) errors["c-window"] = "Please choose a time window.";
-    if (!val("c-zone")) errors["c-zone"] = "Please choose a time zone.";
-    if (!(consent && consent.checked)) errors["c-consent"] = "Please agree to the Terms of Service and Privacy Policy.";
-    clearErrors();
-    var keys = Object.keys(errors);
-    if (keys.length) {
-      ev.preventDefault();
-      keys.forEach(function (id) { setErr(id, errors[id]); });
-      var first = document.getElementById(keys[0]);
-      if (first && first.focus) first.focus();
-      return;
-    }
-    if (honey && honey.value) return;
-    if (Date.now() - opened < 3000) {
-      ev.preventDefault();
-      var box = document.getElementById("call-guard-msg");
-      if (box) { box.textContent = "Please check the form and try again in a moment."; box.classList.add("is-on"); }
-      return;
-    }
-    ev.preventDefault();
-    var btn = f.querySelector('[type="submit"]');
-    if (btn) btn.disabled = true;
-    var reply = f.querySelector('input[name="_replyto"]');
-    if (!reply) {
-      reply = document.createElement("input");
-      reply.type = "hidden";
-      reply.name = "_replyto";
-      reply.setAttribute("data-clarity-mask", "True");
-      f.appendChild(reply);
-    }
-    reply.value = val("c-email");
-    var data = {};
-    new FormData(f).forEach(function (value, key) { data[key] = value; });
-    fetch(ajaxUrl, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "Accept": "application/json" },
-      body: JSON.stringify(data)
-    }).then(function (res) {
-      return res.json();
-    }).then(function (body) {
-      if (body && (body.success === true || body.success === "true")) {
-        window.location.href = "/thanks.html";
-        return;
-      }
-      var msg = document.getElementById("call-guard-msg");
-      if (msg) { msg.textContent = sendError; msg.classList.add("is-on"); }
-      if (btn) btn.disabled = false;
-    }).catch(function () {
-      var msg = document.getElementById("call-guard-msg");
-      if (msg) { msg.textContent = sendError; msg.classList.add("is-on"); }
-      if (btn) btn.disabled = false;
-    });
   });
 })();
 </script>

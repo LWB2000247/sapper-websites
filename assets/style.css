@@ -217,7 +217,7 @@ body:has(main.thanks){background:#141210}
 .legal h1{font-family:Archivo,Inter,sans-serif;font-weight:500;font-stretch:125%;font-size:clamp(40px,6vw,72px);letter-spacing:-.055em;line-height:.92;color:#312726}
 .legal h2{font-family:Archivo,Inter,sans-serif;font-weight:500;font-stretch:120%;font-size:clamp(26px,3vw,34px);letter-spacing:-.04em;margin-top:2.5rem;line-height:1.05;color:#312726;scroll-margin-top:5.5rem}
 .legal p,.legal li{font-size:17px;line-height:1.65;color:#312726;max-width:none;overflow-wrap:break-word}
-#start,#contact{scroll-margin-top:5.5rem}
+#start,#contact,#schedule-call{scroll-margin-top:5.5rem}
 .legal p{margin-top:1rem}
 .legal ul{margin:1rem 0 0 1.25rem;list-style:disc}
 .legal li{margin-top:.75rem}

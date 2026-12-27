@@ -5,14 +5,14 @@
       onerror= / onload= style handlers, template markers, null bytes, and control characters.
    3. Email must match a simple strict pattern. Phone may use only digits, spaces, and + - ( ).
       A site must be a hostname or an http(s) URL and must not contain spaces.
-   4. "What you need" may contain at most two URLs.
+   4. Phone number and the best day and time for a call are required.
    5. The Terms and Privacy checkbox is required.
    6. Spam traps: the honeypot must stay empty, and a send in the first 3 seconds is refused.
    The messages below are plain language. They do not name the rule that failed.
 */
 (function (root) {
   "use strict";
-  var LIMITS = { name: 80, email: 120, phone: 30, business: 120, need: 1500, site: 200 };
+  var LIMITS = { name: 80, email: 120, phone: 30, business: 120, callTime: 120, site: 200 };
   var WAIT_MS = 3000;
   var PLAIN = "Please rephrase this so it is plain text.";
   var EMAIL_RE = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
@@ -42,11 +42,6 @@
     return false;
   }
 
-  function countUrls(value) {
-    var found = value.match(/https?:\/\/\S+|www\.\S+/gi);
-    return found ? found.length : 0;
-  }
-
   function trim(value) {
     return String(value == null ? "" : value).trim();
   }
@@ -57,7 +52,7 @@
     var email = trim(input.email);
     var phone = trim(input.phone);
     var business = trim(input.business);
-    var need = trim(input.need);
+    var callTime = trim(input.callTime);
     var site = trim(input.site);
     var honey = trim(input.honey);
     var elapsed = opts && typeof opts.elapsedMs === "number" ? opts.elapsedMs : 0;
@@ -81,7 +76,8 @@
       }
     }
 
-    if (phone) {
+    if (!phone) errors.phone = "Please enter your phone number.";
+    else {
       checkText("phone", phone, LIMITS.phone, false);
       if (!errors.phone && (!PHONE_RE.test(phone) || !/\d/.test(phone))) {
         errors.phone = "Please enter a phone number using digits, spaces, and + - ( ).";
@@ -91,13 +87,8 @@
     if (!business) errors.business = "Please enter the business name.";
     else checkText("business", business, LIMITS.business, false);
 
-    if (!need) errors.need = "Please say what you need.";
-    else {
-      checkText("need", need, LIMITS.need, true);
-      if (!errors.need && countUrls(need) > 2) {
-        errors.need = "Please include no more than two links in this answer.";
-      }
-    }
+    if (!callTime) errors.callTime = "Please enter the best day and time for a quick call.";
+    else checkText("callTime", callTime, LIMITS.callTime, false);
 
     if (site) {
       checkText("site", site, LIMITS.site, false);
@@ -113,7 +104,7 @@
     }
 
     return { ok: Object.keys(errors).length === 0, errors: errors, values: {
-      name: name, email: email, phone: phone, business: business, need: need, site: site
+      name: name, email: email, phone: phone, business: business, callTime: callTime, site: site
     } };
   }
 
