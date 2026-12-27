@@ -353,6 +353,7 @@ html.is-scrolled .home .site-header{
 .home .price-card .btn{margin-top:1.35rem}
 .home .price-note{margin-top:.9rem;font-size:16px;line-height:1.5;color:var(--muted)}
 .home .plan-row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.5vw,18px);margin-top:1.25rem}
+.home .plan-row-one{grid-template-columns:minmax(0,22rem)}
 .home .plan{
   position:relative;
   min-width:0;
