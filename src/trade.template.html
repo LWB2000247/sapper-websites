@@ -75,7 +75,7 @@
     <div class="contact-grid">
       <div class="contact-intro">
         <h2 id="contact-h">Start your 1-page website.</h2>
-        <p class="muted">We reply by email. No call needed.</p>
+        <p class="muted">Leave your details and a good time for a quick call. We will go over your business together and build your preview page.</p>
         <p class="hint">Only the starred answers are required.</p>
         <p class="hint">Sapper Websites is a DBA of Sapper Advanced Technologies LLC, based in Piketon, Ohio.</p>
       </div>
@@ -101,9 +101,9 @@
         </div>
         <div class="form-row">
         <div class="field">
-          <label for="f-phone">Phone<span class="opt"> (optional)</span></label>
-          <input id="f-phone" name="Phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" aria-describedby="f-phone-err" data-clarity-mask="True">
-          <p id="f-phone-err" class="field-error"></p>
+          <label for="f-phone">Phone number <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-phone" name="Phone number" type="tel" required aria-required="true" autocomplete="tel" inputmode="tel" maxlength="30" aria-describedby="f-phone-err" data-clarity-mask="True">
+          <p id="f-phone-err" class="field-error">Please enter your phone number.</p>
         </div>
         <div class="field">
           <label for="f-business">Business name <span class="req" aria-hidden="true">*</span></label>
@@ -112,9 +112,9 @@
         </div>
         </div>
         <div class="field">
-          <label for="f-need">What you need <span class="req" aria-hidden="true">*</span></label>
-          <textarea id="f-need" name="What you need" rows="4" required aria-required="true" maxlength="1500" placeholder="What do you need, in a sentence or two?" aria-describedby="f-need-err" data-clarity-mask="True"></textarea>
-          <p id="f-need-err" class="field-error">Please say what you need.</p>
+          <label for="f-call">Best day and time for a quick call <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-call" name="Best day and time for a quick call" type="text" required aria-required="true" maxlength="120" placeholder="Tuesday morning" aria-describedby="f-call-err" data-clarity-mask="True">
+          <p id="f-call-err" class="field-error">Please enter the best day and time for a quick call.</p>
         </div>
         <div class="field">
           <label for="f-site">Current site or domain<span class="opt"> (optional)</span></label>
@@ -128,7 +128,7 @@
         </div>
         <div class="form-submit">
           <button class="btn btn-primary btn-lg" type="submit">{{nav_cta_label}}</button>
-          <p class="form-after">No call needed. We reply by email.</p>
+          <p class="form-after">By submitting your phone number, you are asking Sapper Websites to call you back at your requested time.</p>
         </div>
         <p class="hp" aria-hidden="true">
           <label>Leave this field empty<input type="text" name="_honey" tabindex="-1" autocomplete="off" data-clarity-mask="True"></label>
@@ -158,7 +158,7 @@
   var opened = window.__formOpened || Date.now();
   var ajaxUrl = "https://formsubmit.co/ajax/e86e443427ce91d35f0997069968e91a";
   var sendError = "Sorry, that didn't go through. Please try again in a moment.";
-  var ids = {name:"f-name", email:"f-email", phone:"f-phone", business:"f-business", need:"f-need", site:"f-site", consent:"f-consent"};
+  var ids = {name:"f-name", email:"f-email", phone:"f-phone", business:"f-business", callTime:"f-call", site:"f-site", consent:"f-consent"};
   function read(id) {
     var el = document.getElementById(id);
     return el ? el.value : "";
@@ -189,13 +189,13 @@
         email: read("f-email"),
         phone: read("f-phone"),
         business: read("f-business"),
-        need: read("f-need"),
+        callTime: read("f-call"),
         site: read("f-site"),
         consent: !!(consent && consent.checked),
         honey: honey ? honey.value : ""
       }, { elapsedMs: Date.now() - opened });
       var values = result.values;
-      var map = {name:"f-name", email:"f-email", phone:"f-phone", business:"f-business", need:"f-need", site:"f-site"};
+      var map = {name:"f-name", email:"f-email", phone:"f-phone", business:"f-business", callTime:"f-call", site:"f-site"};
       Object.keys(map).forEach(function (key) {
         var el = document.getElementById(map[key]);
         if (el) el.value = values[key];

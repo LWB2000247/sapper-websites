@@ -13,7 +13,7 @@ function fields(over) {
     email: "ada@example.com",
     phone: "+1 740 259 5954",
     business: "Example Bakery",
-    need: "A small site with a menu and a contact form.",
+    callTime: "Tuesday morning",
     site: "example.com",
     consent: true,
     honey: ""
@@ -33,8 +33,8 @@ function check(name, cond, detail) {
 const good = validate(fields(), { elapsedMs: 4000 });
 check("normal request passes", good.ok === true, JSON.stringify(good.errors));
 
-const script = validate(fields({ need: "Hello <script>alert(1)</script>" }), { elapsedMs: 4000 });
-check("script tag blocked", script.ok === false && script.errors.need, JSON.stringify(script.errors));
+const script = validate(fields({ callTime: "Hello <script>alert(1)</script>" }), { elapsedMs: 4000 });
+check("script tag blocked", script.ok === false && script.errors.callTime, JSON.stringify(script.errors));
 
 const jsUrl = validate(fields({ site: "javascript:alert(1)" }), { elapsedMs: 4000 });
 check("javascript URL blocked", jsUrl.ok === false && jsUrl.errors.site, JSON.stringify(jsUrl.errors));
@@ -45,8 +45,8 @@ check("invalid email blocked", email.ok === false && email.errors.email, JSON.st
 const long = validate(fields({ name: "A".repeat(81) }), { elapsedMs: 4000 });
 check("over-long name blocked", long.ok === false && long.errors.name, JSON.stringify(long.errors));
 
-const dataUrl = validate(fields({ need: "See data:text/html,hi" }), { elapsedMs: 4000 });
-check("data URL blocked", dataUrl.ok === false && dataUrl.errors.need, JSON.stringify(dataUrl.errors));
+const dataUrl = validate(fields({ callTime: "See data:text/html,hi" }), { elapsedMs: 4000 });
+check("data URL blocked", dataUrl.ok === false && dataUrl.errors.callTime, JSON.stringify(dataUrl.errors));
 
 const handler = validate(fields({ business: "Shop onerror=alert(1)" }), { elapsedMs: 4000 });
 check("onerror handler blocked", handler.ok === false && handler.errors.business, JSON.stringify(handler.errors));
@@ -60,15 +60,11 @@ check("dollar marker blocked", dollar.ok === false && dollar.errors.name, JSON.s
 const nul = validate(fields({ name: "Ada\u0000Lovelace" }), { elapsedMs: 4000 });
 check("null byte blocked", nul.ok === false && nul.errors.name, JSON.stringify(nul.errors));
 
-const urls = validate(fields({
-  need: "Look at https://a.example/one and https://b.example/two and www.c.example/three please."
-}), { elapsedMs: 4000 });
-check("three links blocked", urls.ok === false && /two links/.test(urls.errors.need || ""), JSON.stringify(urls.errors));
+const missingPhone = validate(fields({ phone: "" }), { elapsedMs: 4000 });
+check("missing phone blocked", missingPhone.ok === false && missingPhone.errors.phone, JSON.stringify(missingPhone.errors));
 
-const two = validate(fields({
-  need: "Look at https://a.example and https://b.example only."
-}), { elapsedMs: 4000 });
-check("two links allowed", two.ok === true, JSON.stringify(two.errors));
+const missingTime = validate(fields({ callTime: "" }), { elapsedMs: 4000 });
+check("missing call time blocked", missingTime.ok === false && missingTime.errors.callTime, JSON.stringify(missingTime.errors));
 
 const phone = validate(fields({ phone: "call me" }), { elapsedMs: 4000 });
 check("phone letters blocked", phone.ok === false && phone.errors.phone, JSON.stringify(phone.errors));
@@ -82,8 +78,8 @@ check("honeypot blocked", honey.ok === false && honey.errors.form, JSON.stringif
 const bare = validate(fields({ consent: false, phone: "", site: "" }), { elapsedMs: 4000 });
 check("missing consent blocked", bare.ok === false && bare.errors.consent, JSON.stringify(bare.errors));
 
-const optional = validate(fields({ phone: "", site: "" }), { elapsedMs: 4000 });
-check("empty optional fields pass", optional.ok === true, JSON.stringify(optional.errors));
+const optional = validate(fields({ site: "" }), { elapsedMs: 4000 });
+check("empty optional site passes", optional.ok === true, JSON.stringify(optional.errors));
 
 if (failed) {
   console.error(failed + " failed");
