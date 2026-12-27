@@ -128,6 +128,20 @@ html.is-scrolled .home .site-header{
 .home .section-intro{max-width:38rem;margin:0 auto;text-align:center}
 .home .section-intro+.section-intro{margin-top:.75rem}
 .home .hero-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.75rem 1.25rem;margin-top:clamp(14px,2vh,22px)}
+.home .btn-secondary{
+  min-height:44px;
+  height:56px;
+  padding:0 1.35rem;
+  border:1px solid rgba(255,248,237,.62);
+  background:transparent;
+  color:#FFF8ED;
+  box-shadow:none;
+  text-decoration:none
+}
+.home .btn-secondary:hover,.home .btn-secondary:focus-visible{color:#FFF8ED;background:rgba(255,248,237,.08)}
+.home .trade-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem;margin:1.25rem 0 0}
+.home.trade .btn-secondary{border-color:rgba(20,18,16,.45);color:#141210;background:transparent}
+.home.trade .btn-secondary:hover,.home.trade .btn-secondary:focus-visible{color:#141210;background:rgba(20,18,16,.06)}
 @media(min-width:56rem){
   .home .hero-sub,.home .hero-offer-note{margin-left:0;margin-right:0}
   .home .hero-actions{justify-content:flex-start}
@@ -419,15 +433,15 @@ html.is-scrolled .home .site-header{
 .home .contact .field label{display:block;min-height:0;padding:0;color:#FFF8ED;font-size:15px;font-weight:600;letter-spacing:.04em;line-height:1.35}
 .home .contact .req{color:#FFF8ED}
 .home .contact .opt{color:#D5CEC6;font-weight:500;opacity:1}
-.home .contact .field input,.home .contact .field textarea{
+.home .contact .field input,.home .contact .field textarea,.home .contact .field select{
   box-sizing:border-box;width:100%;height:52px;min-height:52px;margin:0;padding:0 16px;
   font-size:17px;line-height:1.3;color:#FFF8ED;background:#1C1A17;
   border:1px solid rgba(255,248,237,.32);border-radius:12px;box-shadow:none
 }
 .home .contact .field textarea{height:auto;min-height:9rem;padding:14px 16px;line-height:1.45;resize:vertical}
 .home .contact .field input::placeholder,.home .contact .field textarea::placeholder{color:#C9C2B8;opacity:1}
-.home .contact .field input:focus,.home .contact .field textarea:focus{border-color:#FFF8ED;background:#1C1A17}
-.home .contact .field input:user-invalid,.home .contact .field textarea:user-invalid,.home .contact .field input[aria-invalid="true"],.home .contact .field textarea[aria-invalid="true"]{border-color:#FECACA;background:#1C1A17}
+.home .contact .field input:focus,.home .contact .field textarea:focus,.home .contact .field select:focus{border-color:#FFF8ED;background:#1C1A17}
+.home .contact .field input:user-invalid,.home .contact .field textarea:user-invalid,.home .contact .field select:user-invalid,.home .contact .field input[aria-invalid="true"],.home .contact .field textarea[aria-invalid="true"],.home .contact .field select[aria-invalid="true"]{border-color:#FECACA;background:#1C1A17}
 .home .contact .field-error{color:#FECACA;font-size:15px;font-weight:600;line-height:1.4}
 .home .contact .consent{align-items:start;column-gap:.85rem;row-gap:.4rem}
 .home .contact .consent input{width:24px;height:24px;margin-top:.35rem;accent-color:#FFF8ED}

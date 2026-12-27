@@ -119,7 +119,7 @@ trades = [
         "h1": "Websites for plumbers",
         "demo": "/demos/plumbing-hvac.html",
         "lead": "A plumber needs a page that says what work you do and how a customer can call.",
-        "description": "A 1-page website for plumbers, with services, service area, and a phone number or contact form. First 10 clients: $0 build, then $50 a month.",
+        "description": "A 1-page website for plumbers, with services, service area, and a phone number or contact form. First 10 clients: $0 build, then $50/month for 6 months.",
         "blocks": [
             ("Getting calls", "The page puts your phone number and contact form where a visitor can find them, so a person with a leak can call or write."),
             ("Mobile speed", "The page is one column on a phone, with the services and the contact details near the top."),
@@ -138,7 +138,7 @@ trades = [
         "h1": "Websites for roofers",
         "demo": "/demos/roofing.html",
         "lead": "A roofer needs a page that says what roof work you do and how a customer can ask for an estimate.",
-        "description": "A 1-page website for roofers, with services, service area, and a phone number or contact form. First 10 clients: $0 build, then $50 a month.",
+        "description": "A 1-page website for roofers, with services, service area, and a phone number or contact form. First 10 clients: $0 build, then $50/month for 6 months.",
         "blocks": [
             ("Getting estimate requests", "The page puts your phone number and contact form where a visitor can find them, so a homeowner can ask for an estimate."),
             ("Mobile speed", "The page is one column on a phone, with the services and the contact details near the top."),
@@ -157,7 +157,7 @@ trades = [
         "h1": "Websites for dentists",
         "demo": "/demos/dental.html",
         "lead": "A dentist needs a page that says what care you offer and how a patient can ask for an appointment.",
-        "description": "A 1-page website for dentists, with services, service area, and a phone number or contact form. First 10 clients: $0 build, then $50 a month.",
+        "description": "A 1-page website for dentists, with services, service area, and a phone number or contact form. First 10 clients: $0 build, then $50/month for 6 months.",
         "blocks": [
             ("Getting appointment requests", "The page puts your phone number and contact form where a visitor can find them, so a patient can ask for an appointment."),
             ("Mobile speed", "The page is one column on a phone, with the services and the contact details near the top."),
