@@ -118,10 +118,17 @@ html.is-scrolled .home .site-header{
   color:#FFF8ED;
   text-wrap:balance
 }
+.home .hero-offer-note{
+  max-width:36rem;
+  margin:clamp(10px,1.4vh,14px) auto 0;
+  color:#D5CEC6;
+  font-size:17px;
+  line-height:1.5
+}
 .home .section-intro{max-width:38rem;margin:0 auto;text-align:center}
 .home .hero-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.75rem 1.25rem;margin-top:clamp(14px,2vh,22px)}
 @media(min-width:56rem){
-  .home .hero-sub{margin-left:0;margin-right:0}
+  .home .hero-sub,.home .hero-offer-note{margin-left:0;margin-right:0}
   .home .hero-actions{justify-content:flex-start}
 }
 .home .quiet-link{color:#FFF8ED;font-size:16px;font-weight:600;min-height:44px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}

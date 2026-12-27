@@ -106,9 +106,10 @@ for fname, title, desc in legal_pages:
                   .replace("{{legal_description}}", html.escape(desc, quote=True))
                   .replace("{{legal_file}}", fname), page_nav(False))
     (root / fname).write_text(page.replace("@@LEGAL_BODY@@", body))
-TIMELINE = "We aim to have your page ready to review within 48 hours after you sign the agreement, pay the deposit and send us the details we need. The site goes live once you approve it."
+TIMELINE = "We aim to have your preview page ready to review within 48 hours after you send us your business details. If you don't like it, you pay nothing and walk away. You only pay $450 once you approve it to go live."
+OWNERSHIP = "The preview stays our property until paid, and nothing goes live without your written agreement and payment."
 BUILD_LINE = "I build each site with modern tools, including AI, and check and finish every page myself."
-COST = "A 1-page website is $450. " + TIMELINE + " After launch, maintenance is $190 a month on the 12-month plan or $220 a month on the 6-month plan, with hosting and your domain included. 2 rounds of revisions included. Full terms, including payment and cancellation, are in the written agreement we send you by email before you commit."
+COST = "A 1-page website is $450. We build your preview page first. " + TIMELINE + " " + OWNERSHIP + " After launch, maintenance is $190 a month on the 12-month plan or $220 a month on the 6-month plan, with hosting and your domain included. 2 rounds of revisions included. Full terms, including payment and cancellation, are in the written agreement we send you by email before you commit."
 WRITE = "No. You tell us about your business. " + BUILD_LINE
 trades = [
     {
